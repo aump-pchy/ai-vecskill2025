@@ -1,0 +1,27 @@
+site_name: AI-VEC Skill 2025
+theme:
+  name: material
+  language: th
+  color_mode: auto
+  user_color_mode_toggle: true
+  logo: assets/agents.png
+  favicon: assets/agents.png
+  features:
+    - toc.integrate
+
+nav:
+  - หน้าแรก: index.md
+  - กำหนดการแข่งขัน: schedule.md
+
+  - "ทักษะการวิเคราะห์ข้อมูล (ปวช.)":
+      - ภาพรวม: da59/index.md
+      - เกณฑ์ กติกา: da59/rules.md
+      - ตัวอย่างข้อมูลในการแข่งขัน: da59/sample_data.md
+
+  - "ทักษะเทคโนโลยีปัญญาประดิษฐ์ (ปวส.)":
+      - ภาพรวม: ai60/index.md
+      - เกณฑ์ กติกา: ai60/rules.md
+      - ชุดข้อมูลในการแข่งขัน: ai60/dataset.md
+
+extra_css:
+  - stylesheet/custom.css
